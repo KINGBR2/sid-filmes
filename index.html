@@ -31,7 +31,7 @@
       <div class="hero-content">
         <div class="eyebrow"><span class="eyebrow-line"></span> SEU PRÓXIMO UNIVERSO COMEÇA AQUI</div>
         <h1>Histórias que<br> <span>acendem</span> a tela.</h1>
-        <p>Explore filmes, séries e animes. Encontre onde assistir gratuitamente em plataformas oficiais.</p>
+        <p>Pesquise pelo nome do filme, série ou anime e descubra onde assistir em plataformas oficiais.</p>
         <div class="hero-actions"><button class="primary-btn" id="explore-btn">⌕ &nbsp; Explorar catálogo</button><button class="ghost-btn" id="surprise-btn">✦ &nbsp; Surpreenda-me</button></div>
         <div class="hero-note"><span class="tiny-check">✓</span> Só fontes gratuitas e legais</div>
       </div>
@@ -40,13 +40,8 @@
     </section>
 
 
-    <section class="api-setup" aria-label="Catálogo ampliado">
-      <div><div class="eyebrow"><span class="eyebrow-line"></span> ACERVO GLOBAL</div><h2>Milhares de títulos. <span>Um só lugar.</span></h2><p>Conecte o catálogo TMDB para pesquisar filmes e séries do mundo todo e consultar onde estão disponíveis legalmente no seu país.</p></div>
-      <div class="api-controls"><label>Chave API TMDB <input id="tmdb-key" type="password" placeholder="Cole sua chave API v3" autocomplete="off"></label><label>País <select id="watch-country"><option value="CH">Suíça</option><option value="BR">Brasil</option><option value="US">Estados Unidos</option><option value="PT">Portugal</option></select></label><button class="primary-btn" id="connect-tmdb">Conectar catálogo</button><small id="api-status">A chave fica salva somente neste navegador.</small></div>
-    </section>
-
-    <section class="catalog-section" id="catalog">
-      <div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> CENTRAL DE ENTRETENIMENTO</div><h2>Explore o <span>catálogo</span></h2><p>Encontre algo incrível para assistir hoje.</p></div><div class="catalog-tools"><label class="search-box"><span>⌕</span><input id="search-input" type="search" placeholder="Buscar título..." autocomplete="off"><kbd>⌘ K</kbd></label><button class="filter-btn" id="filter-toggle">☷ <span>Filtros</span></button></div></div>
+      <section class="catalog-section" id="catalog">
+      <div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> CENTRAL DE ENTRETENIMENTO</div><h2>Explore o <span>catálogo</span></h2><p>Encontre algo incrível para assistir hoje.</p></div><div class="catalog-tools"><label class="search-box"><span>⌕</span><input id="search-input" type="search" placeholder="Digite o nome do filme, por exemplo: Gente Grande" autocomplete="off"><kbd>⌘ K</kbd></label><button class="filter-btn" id="filter-toggle">☷ <span>Filtros</span></button></div></div>
       <div class="filter-panel" id="filter-panel"><label>Gênero<select id="genre-filter"><option value="Todos">Todos os gêneros</option></select></label><label>Tipo<select id="type-filter"><option value="Todos">Todos</option><option>Filmes</option><option>Séries</option><option>Animes</option></select></label><label>Disponibilidade<select id="source-filter"><option value="Todos">Todas</option><option value="free">Com opção gratuita</option></select></label><button id="clear-filters">Limpar filtros</button></div>
       <div class="category-pills" id="category-pills"><button class="pill selected" data-category="Todos">Tudo <span>✦</span></button><button class="pill" data-category="Filmes">Filmes</button><button class="pill" data-category="Séries">Séries</button><button class="pill" data-category="Animes">Animes</button><button class="pill" data-category="Minha lista">♥ Minha lista</button></div>
       <div class="results-line"><span id="results-label">TÍTULOS EM DESTAQUE</span><span id="results-count"></span></div><div class="catalog-paging"><button class="ghost-btn" id="load-more" hidden>Carregar mais títulos</button></div>
@@ -54,7 +49,7 @@
       <div class="empty-state" id="empty-state" hidden><div>✧</div><h3>Nada encontrado por aqui</h3><p>Tente outro título ou ajuste os filtros.</p><button class="ghost-btn" id="empty-reset">Limpar busca</button></div>
     </section>
 
-    <section class="legal-strip"><div class="legal-icon">✓</div><div><b>Catálogo e disponibilidade</b><p>Metadados e imagens fornecidos por TMDB. Disponibilidade regional fornecida via JustWatch. SID FILMES não hospeda vídeos. A disponibilidade pode mudar.</p></div><span class="legal-tag">DADOS EXTERNOS</span></section>
+    <section class="legal-strip"><div class="legal-icon">✓</div><div><b>Catálogo e disponibilidade</b><p>Catálogo público de metadados. As opções de disponibilidade são consultadas no JustWatch para a Suíça. SID FILMES não hospeda vídeos.</p></div><span class="legal-tag">DADOS EXTERNOS</span></section>
   </main>
 
   <footer><a class="brand footer-brand" href="#"><span class="brand-mark">S</span><span>SID <b>FILMES</b></span></a><span>Feito para descobrir boas histórias. <span class="purple">✦</span></span><span>© <span id="year"></span> SID FILMES</span></footer>
