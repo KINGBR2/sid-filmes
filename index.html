@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090611">
+  <meta name="description" content="SID FILMES — descubra filmes, séries e animes em fontes gratuitas e legais.">
+  <title>SID FILMES — seu universo de entretenimento</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="SID FILMES início"><span class="brand-mark">S</span><span>SID <b>FILMES</b></span></a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <button class="nav-link active" data-category="Todos">Início</button>
+      <button class="nav-link" data-category="Filmes">Filmes</button>
+      <button class="nav-link" data-category="Séries">Séries</button>
+      <button class="nav-link" data-category="Animes">Animes</button>
+      <button class="nav-link" data-category="Minha lista">Minha lista <span id="favorite-count" class="count">0</span></button>
+    </nav>
+    <button class="mobile-menu" id="mobile-menu" aria-label="Abrir menu">☰</button>
+    <div class="top-actions"><span class="status-dot"></span><span class="status-text">ACERVO LEGAL</span><button class="avatar" aria-label="Perfil">S</button></div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <div class="eyebrow"><span class="eyebrow-line"></span> SEU PRÓXIMO UNIVERSO COMEÇA AQUI</div>
+        <h1>Histórias que<br> <span>acendem</span> a tela.</h1>
+        <p>Explore filmes, séries e animes. Encontre onde assistir gratuitamente em plataformas oficiais.</p>
+        <div class="hero-actions"><button class="primary-btn" id="explore-btn">⌕ &nbsp; Explorar catálogo</button><button class="ghost-btn" id="surprise-btn">✦ &nbsp; Surpreenda-me</button></div>
+        <div class="hero-note"><span class="tiny-check">✓</span> Só fontes gratuitas e legais</div>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="planet"><div class="planet-shine"></div><div class="planet-ring"></div></div><div class="art-label label-top">SID / UNIVERSE 001</div><div class="art-label label-bottom">STREAM YOUR WAY <span>✦</span></div><div class="floating-card"><span class="float-icon">▶</span><div><b>Seu próximo play</b><small>está a um clique</small></div></div></div>
+      <div class="hero-pagination"><span class="page-current">01</span><span class="page-line"></span><span>03</span></div>
+    </section>
+
+    <section class="catalog-section" id="catalog">
+      <div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> CENTRAL DE ENTRETENIMENTO</div><h2>Explore o <span>catálogo</span></h2><p>Encontre algo incrível para assistir hoje.</p></div><div class="catalog-tools"><label class="search-box"><span>⌕</span><input id="search-input" type="search" placeholder="Buscar título..." autocomplete="off"><kbd>⌘ K</kbd></label><button class="filter-btn" id="filter-toggle">☷ <span>Filtros</span></button></div></div>
+      <div class="filter-panel" id="filter-panel"><label>Gênero<select id="genre-filter"><option value="Todos">Todos os gêneros</option></select></label><label>Tipo<select id="type-filter"><option value="Todos">Todos</option><option>Filmes</option><option>Séries</option><option>Animes</option></select></label><label>Disponibilidade<select id="source-filter"><option value="Todos">Todas</option><option value="free">Com opção gratuita</option></select></label><button id="clear-filters">Limpar filtros</button></div>
+      <div class="category-pills" id="category-pills"><button class="pill selected" data-category="Todos">Tudo <span>✦</span></button><button class="pill" data-category="Filmes">Filmes</button><button class="pill" data-category="Séries">Séries</button><button class="pill" data-category="Animes">Animes</button><button class="pill" data-category="Minha lista">♥ Minha lista</button></div>
+      <div class="results-line"><span id="results-label">TÍTULOS EM DESTAQUE</span><span id="results-count"></span></div>
+      <div class="catalog-grid" id="catalog-grid"></div>
+      <div class="empty-state" id="empty-state" hidden><div>✧</div><h3>Nada encontrado por aqui</h3><p>Tente outro título ou ajuste os filtros.</p><button class="ghost-btn" id="empty-reset">Limpar busca</button></div>
+    </section>
+
+    <section class="legal-strip"><div class="legal-icon">✓</div><div><b>Entretenimento com tranquilidade.</b><p>O SID FILMES direciona para serviços oficiais. A disponibilidade e as condições de cada título podem mudar conforme o país e a plataforma.</p></div><span class="legal-tag">FONTES OFICIAIS</span></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">S</span><span>SID <b>FILMES</b></span></a><span>Feito para descobrir boas histórias. <span class="purple">✦</span></span><span>© <span id="year"></span> SID FILMES</span></footer>
+
+  <div class="modal-backdrop" id="modal" hidden><section class="detail-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button class="modal-close" id="modal-close" aria-label="Fechar">×</button><div class="modal-art" id="modal-art"></div><div class="modal-info"><div class="eyebrow" id="modal-meta"></div><h2 id="modal-title"></h2><p id="modal-description"></p><div class="modal-tags" id="modal-tags"></div><div class="modal-actions"><a class="primary-btn" id="watch-link" href="#" target="_blank" rel="noopener noreferrer">▶ &nbsp; Abrir fonte oficial</a><button class="ghost-btn" id="modal-favorite">♡ Minha lista</button></div><small class="source-disclaimer" id="source-disclaimer"></small></div></section></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
