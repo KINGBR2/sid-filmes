@@ -28,7 +28,7 @@ $("#filter-toggle").addEventListener("click",()=>$("#filter-panel").classList.to
 function clearFilters(){state.search="";state.category="Todos";state.type="Todos";$("#search-input").value="";$("#type-filter").value="Todos";syncPills();loadCatalog()}
 $("#clear-filters").addEventListener("click",clearFilters);$("#empty-reset").addEventListener("click",clearFilters);
 $("#explore-btn").addEventListener("click",()=>{$("#catalog").scrollIntoView({behavior:"smooth"});$("#search-input").focus()});
-$("#surprise-btn").addEventListener("click",()=>{if(state.items.length)openDetail(state.items[Math.floor(Math.random()*state.items.length)].id+"-"+state.items[0].type);else showToast("Nenhum título disponível agora.")});
+$("#surprise-btn").addEventListener("click",()=>{if(state.items.length){const pick=state.items[Math.floor(Math.random()*state.items.length)];openDetail(pick.id+"-"+pick.type)}else showToast("Nenhum título disponível agora.")});
 $("#modal-close").addEventListener("click",closeDetail);modal.addEventListener("click",e=>{if(e.target===modal)closeDetail()});document.addEventListener("keydown",e=>{if(e.key==="Escape")closeDetail()});$("#modal-favorite").addEventListener("click",()=>{if(state.selected)toggleFavorite(state.selected)});
 $("#mobile-menu").addEventListener("click",()=>$(".main-nav").classList.toggle("open"));
 $("#year").textContent=new Date().getFullYear();saveFavorites();loadCatalog();
